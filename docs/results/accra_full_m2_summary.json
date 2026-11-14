@@ -1,0 +1,130 @@
+{
+  "chosen": {
+    "onset": {
+      "name": "C h128 +history feats",
+      "hidden": 128,
+      "lr": 0.001,
+      "wd": 0.0001,
+      "drop": 0.1,
+      "hf": true
+    },
+    "duration": {
+      "name": "A h64 lr2e-3 wd1e-5",
+      "hidden": 64,
+      "lr": 0.002,
+      "wd": 1e-05,
+      "drop": 0.0,
+      "hf": false
+    }
+  },
+  "epochs": {
+    "onset": 4,
+    "duration": 3
+  },
+  "tuning": [
+    {
+      "config": "A h64 lr2e-3 wd1e-5",
+      "epochs": 3,
+      "val_nll_onset": 1.4747650623321533,
+      "val_nll_dur": 2.558932065963745,
+      "prior_nll_onset": 1.4831775426864624,
+      "prior_nll_dur": 2.6269092559814453,
+      "val_bss_vs_b0_median": 0.005076830833450563,
+      "val_bss_vs_b0s_median": 0.0012552883892350541,
+      "val_crps_gain_median": 0.00750008830724902
+    },
+    {
+      "config": "B h128 lr1e-3 wd1e-4 drop0.1",
+      "epochs": 4,
+      "val_nll_onset": 1.476428508758545,
+      "val_nll_dur": 2.5789999961853027,
+      "prior_nll_onset": 1.4831775426864624,
+      "prior_nll_dur": 2.6269092559814453,
+      "val_bss_vs_b0_median": 0.004568403790693898,
+      "val_bss_vs_b0s_median": 0.0011139749475507221,
+      "val_crps_gain_median": 0.047490681418932534
+    },
+    {
+      "config": "C h128 +history feats",
+      "epochs": 4,
+      "val_nll_onset": 1.4744337797164917,
+      "val_nll_dur": 2.579622268676758,
+      "prior_nll_onset": 1.4831775426864624,
+      "prior_nll_dur": 2.6269092559814453,
+      "val_bss_vs_b0_median": 0.005516417000611673,
+      "val_bss_vs_b0s_median": 0.0020220417749522435,
+      "val_crps_gain_median": 0.04637601786495227
+    }
+  ],
+  "test": {
+    "all": {
+      "n_sites": 1127,
+      "bss_vs_b0_median": 0.010492501477682992,
+      "bss_vs_b0_mean": 0.019344827310438996,
+      "bss_vs_b0_ci": [
+        0.01725651952715278,
+        0.021541658340321703
+      ],
+      "share_bss_vs_b0_ge_0_10": 0.025732031943212066,
+      "share_bss_vs_b0_ge_0_05": 0.08251996450754215,
+      "bss_vs_b0s_median": 0.007676679177261447,
+      "share_bss_vs_b0s_ge_0_10": 0.023957409050576754,
+      "bss_vs_const_median": 0.011912285903420972,
+      "b0_vs_const_median": 0.002717551778444016,
+      "b0s_vs_const_median": 0.004241705154466757,
+      "crps_gain_median": 0.02461581264221846,
+      "crps_gain_mean": 0.012901847895767843,
+      "crps_gain_ci": [
+        0.005523325402427365,
+        0.020620044574839146
+      ],
+      "share_crps_gain_ge_0_10": 0.22005323868677906
+    },
+    "irregular": {
+      "n_sites": 564,
+      "bss_vs_b0_median": 0.007518012425106524,
+      "bss_vs_b0_mean": 0.0121170301486244,
+      "bss_vs_b0_ci": [
+        0.010828868151808816,
+        0.01355151591778231
+      ],
+      "share_bss_vs_b0_ge_0_10": 0.005319148936170213,
+      "share_bss_vs_b0_ge_0_05": 0.040780141843971635,
+      "bss_vs_b0s_median": 0.005024801900514353,
+      "share_bss_vs_b0s_ge_0_10": 0.0035460992907801418,
+      "bss_vs_const_median": 0.007818197842171026,
+      "b0_vs_const_median": 0.0010911997680257968,
+      "b0s_vs_const_median": 0.0025955612351291624,
+      "crps_gain_median": 0.022774026640231315,
+      "crps_gain_mean": 0.015408929527262211,
+      "crps_gain_ci": [
+        0.006128212190841577,
+        0.024882545668691834
+      ],
+      "share_crps_gain_ge_0_10": 0.21453900709219859
+    },
+    "regular": {
+      "n_sites": 563,
+      "bss_vs_b0_median": 0.015602287329603226,
+      "bss_vs_b0_mean": 0.026585462477869602,
+      "bss_vs_b0_ci": [
+        0.02288771991265067,
+        0.03067862409560177
+      ],
+      "share_bss_vs_b0_ge_0_10": 0.046181172291296625,
+      "share_bss_vs_b0_ge_0_05": 0.12433392539964476,
+      "bss_vs_b0s_median": 0.01282239050293621,
+      "share_bss_vs_b0s_ge_0_10": 0.04440497335701599,
+      "bss_vs_const_median": 0.018456773894794942,
+      "b0_vs_const_median": 0.004669579569998805,
+      "b0s_vs_const_median": 0.006150969740709167,
+      "crps_gain_median": 0.02493646336531863,
+      "crps_gain_mean": 0.010390313188551457,
+      "crps_gain_ci": [
+        -0.0011386692918057626,
+        0.021615853993639432
+      ],
+      "share_crps_gain_ge_0_10": 0.2255772646536412
+    }
+  }
+}

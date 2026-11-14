@@ -1,0 +1,559 @@
+site,h_bins,bss_m2,stratum
+mahasi-bahraich,2,0.06245546322196316,regular
+mahasi-bahraich,4,0.10557014318687064,regular
+mahasi-bahraich,6,0.1118730269718683,regular
+mahasi-bahraich,8,0.13027740285122857,regular
+mahasi-bahraich,10,0.13345855427304698,regular
+mahasi-bahraich,12,0.1416057900219203,regular
+panki- kanpur,2,0.0023749347222639106,irregular
+panki- kanpur,4,0.0004887825461876716,irregular
+panki- kanpur,6,-0.005876556757552276,irregular
+panki- kanpur,8,-0.007180273201434106,irregular
+panki- kanpur,10,-0.012477185032069515,irregular
+panki- kanpur,12,-0.013614480793053163,irregular
+paisar barabanki,2,0.01189092113947643,irregular
+paisar barabanki,4,0.024076456195039286,irregular
+paisar barabanki,6,0.02647753782709794,irregular
+paisar barabanki,8,0.033062976805321,irregular
+paisar barabanki,10,0.037305323349187236,irregular
+paisar barabanki,12,0.04197471876126935,irregular
+raja bazar nanpara,2,0.12229741131449412,regular
+raja bazar nanpara,4,0.15679362002686803,regular
+raja bazar nanpara,6,0.1899383664205837,regular
+raja bazar nanpara,8,0.19935849599560385,regular
+raja bazar nanpara,10,0.22361795016473995,regular
+raja bazar nanpara,12,0.2273427968051669,regular
+sundarpur - varanasi,2,0.014574902606556916,irregular
+sundarpur - varanasi,4,0.027521756173389922,irregular
+sundarpur - varanasi,6,0.03691673199707912,irregular
+sundarpur - varanasi,8,0.047620274460580925,irregular
+sundarpur - varanasi,10,0.055722300130458646,irregular
+sundarpur - varanasi,12,0.06307206989739156,irregular
+barra - kanpur,2,0.008784441041022717,irregular
+barra - kanpur,4,0.015091908242715335,irregular
+barra - kanpur,6,0.01327379206397672,irregular
+barra - kanpur,8,0.015533361009254842,irregular
+barra - kanpur,10,0.012818588677165565,irregular
+barra - kanpur,12,0.015147867685460947,irregular
+civil line- kanpur,2,0.003372779265012338,irregular
+civil line- kanpur,4,-0.010679315950180568,irregular
+civil line- kanpur,6,-0.021077836386585336,irregular
+civil line- kanpur,8,-0.0294397149075718,irregular
+civil line- kanpur,10,-0.03916662190054376,irregular
+civil line- kanpur,12,-0.04551220685310886,irregular
+haidergarh-barabanki,2,0.029660267713853994,irregular
+haidergarh-barabanki,4,0.04917030685180146,irregular
+haidergarh-barabanki,6,0.06315634454827423,irregular
+haidergarh-barabanki,8,0.08328481131082865,irregular
+haidergarh-barabanki,10,0.07261119532289229,irregular
+haidergarh-barabanki,12,0.09199470323511505,irregular
+jhar pahar jhansi,2,0.0014675708045789326,irregular
+jhar pahar jhansi,4,0.005091132484504324,irregular
+jhar pahar jhansi,6,0.0038671978842715893,irregular
+jhar pahar jhansi,8,0.004866782027213579,irregular
+jhar pahar jhansi,10,0.005170146587355262,irregular
+jhar pahar jhansi,12,0.005554901436853221,irregular
+bari bag saharanpur,2,0.018827162468677994,irregular
+bari bag saharanpur,4,0.014753889218945382,irregular
+bari bag saharanpur,6,0.0244087567175999,irregular
+bari bag saharanpur,8,0.03117489766905146,irregular
+bari bag saharanpur,10,0.037484390808654955,irregular
+bari bag saharanpur,12,0.04335820954241121,irregular
+awas vikas colony barabanki,2,0.017771536988140046,irregular
+awas vikas colony barabanki,4,0.01984453025312649,irregular
+awas vikas colony barabanki,6,0.031117571192873394,irregular
+awas vikas colony barabanki,8,0.03277599245909035,irregular
+awas vikas colony barabanki,10,0.04018759272278294,irregular
+awas vikas colony barabanki,12,0.04074533872577546,irregular
+pandeypur- varanasi,2,0.028121450189923958,irregular
+pandeypur- varanasi,4,0.03863216370390654,irregular
+pandeypur- varanasi,6,0.0538207307243902,irregular
+pandeypur- varanasi,8,0.05909608978276648,irregular
+pandeypur- varanasi,10,0.06960834208139666,irregular
+pandeypur- varanasi,12,0.06941774772963971,irregular
+meerut road ghaziabad,2,0.006243713367221848,irregular
+meerut road ghaziabad,4,0.004957844859290961,irregular
+meerut road ghaziabad,6,0.010106917378919777,irregular
+meerut road ghaziabad,8,0.010056162441024252,irregular
+meerut road ghaziabad,10,0.012436318287050052,irregular
+meerut road ghaziabad,12,0.01333421415928071,irregular
+sarnath - varanasi,2,0.06138378883679818,regular
+sarnath - varanasi,4,0.048912437990235924,regular
+sarnath - varanasi,6,0.0723849609399152,regular
+sarnath - varanasi,8,0.0375079510148717,regular
+sarnath - varanasi,10,-0.003101754673333623,regular
+sarnath - varanasi,12,-0.03877973890667241,regular
+jagatapur-bahraich,2,0.04875991199630336,irregular
+jagatapur-bahraich,4,0.07611493310992357,irregular
+jagatapur-bahraich,6,0.08322428052092956,irregular
+jagatapur-bahraich,8,0.08434010071963327,irregular
+jagatapur-bahraich,10,0.09780093188404904,irregular
+jagatapur-bahraich,12,0.10026996127030963,irregular
+ganeshpur-barabanki,2,0.030638920127897262,irregular
+ganeshpur-barabanki,4,0.06152866131196766,irregular
+ganeshpur-barabanki,6,0.06941744565857477,irregular
+ganeshpur-barabanki,8,0.08640777272094058,irregular
+ganeshpur-barabanki,10,0.09990198629635139,irregular
+ganeshpur-barabanki,12,0.11183192967716715,irregular
+brandawan-barabanki,2,0.10213817344859555,regular
+brandawan-barabanki,4,0.09217065160790472,regular
+brandawan-barabanki,6,0.13136994887203457,regular
+brandawan-barabanki,8,0.12975696674435377,regular
+brandawan-barabanki,10,0.16074320067758296,regular
+brandawan-barabanki,12,0.16008616215724258,regular
+vikas nagar- kanpur,2,0.025815732666362723,irregular
+vikas nagar- kanpur,4,0.031025016769127833,irregular
+vikas nagar- kanpur,6,0.051525425388260326,irregular
+vikas nagar- kanpur,8,0.06124565057080844,irregular
+vikas nagar- kanpur,10,0.07821816961539063,irregular
+vikas nagar- kanpur,12,0.08434567259297865,irregular
+dharampur,2,0.10754662510265922,regular
+dharampur,4,0.15483124860770725,regular
+dharampur,6,0.1746241538368235,regular
+dharampur,8,0.1954668129606053,regular
+dharampur,10,0.21880686489723877,regular
+dharampur,12,0.21520578011884706,regular
+kanjwara-barabanki,2,0.0680649503687425,regular
+kanjwara-barabanki,4,0.12076062009007793,regular
+kanjwara-barabanki,6,0.14625441850430088,regular
+kanjwara-barabanki,8,0.16242595631792345,regular
+kanjwara-barabanki,10,0.16889414316431606,regular
+kanjwara-barabanki,12,0.1817756970415677,regular
+mihinpurwa-bahraich,2,0.034857415470811226,regular
+mihinpurwa-bahraich,4,0.07478959235526561,regular
+mihinpurwa-bahraich,6,0.07784220832942579,regular
+mihinpurwa-bahraich,8,0.09843977387267477,regular
+mihinpurwa-bahraich,10,0.10160432019436871,regular
+mihinpurwa-bahraich,12,0.1142736154657692,regular
+nurwaf mohalla tikaitnagar,2,0.1351856059838773,regular
+nurwaf mohalla tikaitnagar,4,0.14852496449598773,regular
+nurwaf mohalla tikaitnagar,6,0.19040944487554456,regular
+nurwaf mohalla tikaitnagar,8,0.19551208658600694,regular
+nurwaf mohalla tikaitnagar,10,0.2289693137889257,regular
+nurwaf mohalla tikaitnagar,12,0.23162432399868615,regular
+thangaon-sitapur,2,0.034782822633857124,regular
+thangaon-sitapur,4,0.05910481401069123,regular
+thangaon-sitapur,6,0.07854499078980481,regular
+thangaon-sitapur,8,0.09456850629586933,regular
+thangaon-sitapur,10,0.12068349887589136,regular
+thangaon-sitapur,12,0.11932903991352417,regular
+puraini-bahraich,2,0.0031256531077176186,regular
+puraini-bahraich,4,0.002467440913452301,regular
+puraini-bahraich,6,-0.003966244681480768,regular
+puraini-bahraich,8,0.007827844684082708,regular
+puraini-bahraich,10,-0.010889460005058416,regular
+puraini-bahraich,12,-0.0008868852629435597,regular
+arjun nagar-ghaziabad,2,0.0028319997927594986,irregular
+arjun nagar-ghaziabad,4,0.005321960908386214,irregular
+arjun nagar-ghaziabad,6,0.0026471268561867323,irregular
+arjun nagar-ghaziabad,8,0.005165419244529623,irregular
+arjun nagar-ghaziabad,10,0.0001899981837931719,irregular
+arjun nagar-ghaziabad,12,0.0006803395564556336,irregular
+paigwa-barabanki,2,0.13835084309049162,regular
+paigwa-barabanki,4,0.22282542262333205,regular
+paigwa-barabanki,6,0.20204446825951827,regular
+paigwa-barabanki,8,0.23768904297821192,regular
+paigwa-barabanki,10,0.23251604450748242,regular
+paigwa-barabanki,12,0.24741653158916221,regular
+chunaitee gara-saharanpur,2,0.19902456367677046,regular
+chunaitee gara-saharanpur,4,0.07852225971295279,regular
+chunaitee gara-saharanpur,6,0.155305944573641,regular
+chunaitee gara-saharanpur,8,0.07832748367507014,regular
+chunaitee gara-saharanpur,10,0.13866532953749933,regular
+chunaitee gara-saharanpur,12,0.07945734045190755,regular
+dhanoli agra,2,0.02264944815882819,irregular
+dhanoli agra,4,0.04258749912415194,irregular
+dhanoli agra,6,0.06029817378614366,irregular
+dhanoli agra,8,0.0750755529320094,irregular
+dhanoli agra,10,0.08566107729841688,irregular
+dhanoli agra,12,0.10141188888820318,irregular
+kamhira kathura - sitapur,2,0.0218678993787228,regular
+kamhira kathura - sitapur,4,0.054667179736252236,regular
+kamhira kathura - sitapur,6,0.07174027538403216,regular
+kamhira kathura - sitapur,8,0.09506689924872935,regular
+kamhira kathura - sitapur,10,0.11106107127377907,regular
+kamhira kathura - sitapur,12,0.12119509201487066,regular
+raj nagar-ghaziabad,2,0.020142073239858616,irregular
+raj nagar-ghaziabad,4,0.03709041657880796,irregular
+raj nagar-ghaziabad,6,0.044254967598275186,irregular
+raj nagar-ghaziabad,8,0.06168957624670035,irregular
+raj nagar-ghaziabad,10,0.06570044746937476,irregular
+raj nagar-ghaziabad,12,0.07738598512162664,irregular
+pathauli-agra,2,0.130426387608923,regular
+pathauli-agra,4,0.10910411546472254,regular
+pathauli-agra,6,0.1482415924472964,regular
+pathauli-agra,8,0.14327369186383998,regular
+pathauli-agra,10,0.1750785310697014,regular
+pathauli-agra,12,0.15884705125121235,regular
+tap sipaha-barabanki,2,0.10963853760070541,regular
+tap sipaha-barabanki,4,0.10650987353272434,regular
+tap sipaha-barabanki,6,0.10947121679361971,regular
+tap sipaha-barabanki,8,0.1192442212854311,regular
+tap sipaha-barabanki,10,0.14137278384591834,regular
+tap sipaha-barabanki,12,0.13977509976319769,regular
+prem nagar jhansi,2,0.05337316048574947,irregular
+prem nagar jhansi,4,0.05191423988023691,irregular
+prem nagar jhansi,6,0.0689685361596244,irregular
+prem nagar jhansi,8,0.06964862845814002,irregular
+prem nagar jhansi,10,0.0802191139363666,irregular
+prem nagar jhansi,12,0.07948988926600875,irregular
+vijay laxmi nagar sitapur,2,0.050540923148117756,irregular
+vijay laxmi nagar sitapur,4,0.06368333344365362,irregular
+vijay laxmi nagar sitapur,6,0.0781056614578215,irregular
+vijay laxmi nagar sitapur,8,0.08347040456196642,irregular
+vijay laxmi nagar sitapur,10,0.09973076222655886,irregular
+vijay laxmi nagar sitapur,12,0.10222682897969548,irregular
+jyotishah alampur- sitapur,2,0.00562504595714064,regular
+jyotishah alampur- sitapur,4,0.08569858566838973,regular
+jyotishah alampur- sitapur,6,0.0746066296629565,regular
+jyotishah alampur- sitapur,8,0.16346611322495774,regular
+jyotishah alampur- sitapur,10,0.1384949555851076,regular
+jyotishah alampur- sitapur,12,0.2083112105944961,regular
+devtapur-sitapur,2,0.11903212393342799,regular
+devtapur-sitapur,4,0.14635161468366176,regular
+devtapur-sitapur,6,0.20467273158378785,regular
+devtapur-sitapur,8,0.20090499761592184,regular
+devtapur-sitapur,10,0.2313651567965379,regular
+devtapur-sitapur,12,0.2056425424943441,regular
+huzurpur-bahraich,2,0.08919263667880939,irregular
+huzurpur-bahraich,4,0.07501766189479064,irregular
+huzurpur-bahraich,6,0.11409488419680369,irregular
+huzurpur-bahraich,8,0.11028833630891122,irregular
+huzurpur-bahraich,10,0.14283462608772945,irregular
+huzurpur-bahraich,12,0.14928725648229113,irregular
+sarang talab - varanasi,2,0.015195683357890122,irregular
+sarang talab - varanasi,4,0.04976590352567545,irregular
+sarang talab - varanasi,6,0.05801188206816155,irregular
+sarang talab - varanasi,8,0.08100839882588506,irregular
+sarang talab - varanasi,10,0.0826920229051149,irregular
+sarang talab - varanasi,12,0.10042296741697132,irregular
+bhavaniyapur baharaich,2,0.07021532272735953,irregular
+bhavaniyapur baharaich,4,0.10869285761357306,irregular
+bhavaniyapur baharaich,6,0.14037079147347886,irregular
+bhavaniyapur baharaich,8,0.168572084310321,irregular
+bhavaniyapur baharaich,10,0.18576115347069333,irregular
+bhavaniyapur baharaich,12,0.20053590501940566,irregular
+takia jarwal kasba,2,0.16544893397693217,regular
+takia jarwal kasba,4,0.20585532083625968,regular
+takia jarwal kasba,6,0.230837063268316,regular
+takia jarwal kasba,8,0.2365346226998538,regular
+takia jarwal kasba,10,0.24059068577591036,regular
+takia jarwal kasba,12,0.23147765445424529,regular
+kumarheda-saharanpur,2,0.04513476993610732,regular
+kumarheda-saharanpur,4,0.10228896140126054,regular
+kumarheda-saharanpur,6,0.10038090754640594,regular
+kumarheda-saharanpur,8,0.1049784582200265,regular
+kumarheda-saharanpur,10,0.11426839208301087,regular
+kumarheda-saharanpur,12,0.10007574224208748,regular
+bhattha mehmoodabad,2,0.1364999209281369,regular
+bhattha mehmoodabad,4,0.19953837007126252,regular
+bhattha mehmoodabad,6,0.25314366307529523,regular
+bhattha mehmoodabad,8,0.2711419092765208,regular
+bhattha mehmoodabad,10,0.31421866305546986,regular
+bhattha mehmoodabad,12,0.33709593788118053,regular
+chowk bazar jarwal kasba,2,0.16453445035185066,regular
+chowk bazar jarwal kasba,4,0.21140463318302594,regular
+chowk bazar jarwal kasba,6,0.23871543978699938,regular
+chowk bazar jarwal kasba,8,0.24904563460769036,regular
+chowk bazar jarwal kasba,10,0.24975082046757202,regular
+chowk bazar jarwal kasba,12,0.24347311286155815,regular
+mukimpur-sitapur,2,-0.02225567425452768,irregular
+mukimpur-sitapur,4,-0.037016778348487156,irregular
+mukimpur-sitapur,6,-0.00541450904151497,irregular
+mukimpur-sitapur,8,0.012941113958757633,irregular
+mukimpur-sitapur,10,0.023642528942630636,irregular
+mukimpur-sitapur,12,0.0211874558831332,irregular
+sidhauli town,2,0.14839352845895493,regular
+sidhauli town,4,0.1463049799916153,regular
+sidhauli town,6,0.17355531137127544,regular
+sidhauli town,8,0.17164292735035536,regular
+sidhauli town,10,0.1765364100470178,regular
+sidhauli town,12,0.17114745016505173,regular
+sahdipur-sitapur,2,0.09243779827640408,irregular
+sahdipur-sitapur,4,0.13923919829861153,irregular
+sahdipur-sitapur,6,0.1799491145514115,irregular
+sahdipur-sitapur,8,0.18502626949949796,irregular
+sahdipur-sitapur,10,0.21431782316290182,irregular
+sahdipur-sitapur,12,0.2187413285763945,irregular
+mughalsarai - chandauli,2,0.08164264462476767,regular
+mughalsarai - chandauli,4,0.09223339738457037,regular
+mughalsarai - chandauli,6,0.11304128208136077,regular
+mughalsarai - chandauli,8,0.08790011381746066,regular
+mughalsarai - chandauli,10,0.0845165399422354,regular
+mughalsarai - chandauli,12,0.04728234040673862,regular
+nazirpura-bahraich,2,0.008285358291763911,irregular
+nazirpura-bahraich,4,0.010936645171249926,irregular
+nazirpura-bahraich,6,0.011994438436853105,irregular
+nazirpura-bahraich,8,0.012136131290361618,irregular
+nazirpura-bahraich,10,0.015089434865900087,irregular
+nazirpura-bahraich,12,0.014012606588867715,irregular
+kanoongopura bahraich,2,0.006328383483124256,irregular
+kanoongopura bahraich,4,0.025896395354292556,irregular
+kanoongopura bahraich,6,0.02366286474220569,irregular
+kanoongopura bahraich,8,0.036766364160924936,irregular
+kanoongopura bahraich,10,0.03364340122835108,irregular
+kanoongopura bahraich,12,0.04082055420288544,irregular
+dashehrabagh barabanki,2,0.053792323625261984,irregular
+dashehrabagh barabanki,4,0.03152407663617507,irregular
+dashehrabagh barabanki,6,0.060947405356483686,irregular
+dashehrabagh barabanki,8,0.05010614792980417,irregular
+dashehrabagh barabanki,10,0.057209832540847105,irregular
+dashehrabagh barabanki,12,0.042772164771676335,irregular
+shastri nagar-kanpur,2,0.08158501767122406,irregular
+shastri nagar-kanpur,4,0.09676169827099601,irregular
+shastri nagar-kanpur,6,0.14833611792705714,irregular
+shastri nagar-kanpur,8,0.1633203216933482,irregular
+shastri nagar-kanpur,10,0.1977568358438837,irregular
+shastri nagar-kanpur,12,0.2056009413339036,irregular
+bardaha-bahraich,2,0.06734371943029649,regular
+bardaha-bahraich,4,0.09755169005907172,regular
+bardaha-bahraich,6,0.12357725440360012,regular
+bardaha-bahraich,8,0.13698254018978562,regular
+bardaha-bahraich,10,0.15211099084772717,regular
+bardaha-bahraich,12,0.1443068601154459,regular
+khindaura- sitapur,2,0.22611224425275556,regular
+khindaura- sitapur,4,0.2538992269537169,regular
+khindaura- sitapur,6,0.32573142500466534,regular
+khindaura- sitapur,8,0.3508859163935142,regular
+khindaura- sitapur,10,0.3936189651547678,regular
+khindaura- sitapur,12,0.4013936065236867,regular
+aliganj- lucknow,2,0.012136743417582085,irregular
+aliganj- lucknow,4,0.014572613014242175,irregular
+aliganj- lucknow,6,0.01974771261798991,irregular
+aliganj- lucknow,8,0.02342395845676548,irregular
+aliganj- lucknow,10,0.025558404301680104,irregular
+aliganj- lucknow,12,0.02779848627653181,irregular
+tedwadih- sitapur,2,0.06293999435803144,regular
+tedwadih- sitapur,4,0.09765794942744188,regular
+tedwadih- sitapur,6,0.12661586378088752,regular
+tedwadih- sitapur,8,0.15374900373284384,regular
+tedwadih- sitapur,10,0.16536826464706933,regular
+tedwadih- sitapur,12,0.19415699259367802,regular
+shivpur-varanasi,2,0.05614038692432577,regular
+shivpur-varanasi,4,0.1861752381335463,regular
+shivpur-varanasi,6,0.20510237841835366,regular
+shivpur-varanasi,8,0.25704692689715847,regular
+shivpur-varanasi,10,0.26941321460785084,regular
+shivpur-varanasi,12,0.29434370956722633,regular
+jhundapura-noida,2,0.027801762645934258,irregular
+jhundapura-noida,4,0.01910410814538066,irregular
+jhundapura-noida,6,0.019191605489073615,irregular
+jhundapura-noida,8,0.02202356071400635,irregular
+jhundapura-noida,10,0.02272540147064228,irregular
+jhundapura-noida,12,0.029239167539530153,irregular
+kadirabag 1 ramnagar,2,0.09392395482339433,regular
+kadirabag 1 ramnagar,4,0.24910784539997222,regular
+kadirabag 1 ramnagar,6,0.23098336931576569,regular
+kadirabag 1 ramnagar,8,0.28502141787870683,regular
+kadirabag 1 ramnagar,10,0.2747684842235959,regular
+kadirabag 1 ramnagar,12,0.30047011725101447,regular
+shahabganj - chandauli,2,0.3211839426477924,regular
+shahabganj - chandauli,4,0.3958843184026414,regular
+shahabganj - chandauli,6,0.2780198629856758,regular
+shahabganj - chandauli,8,0.3735337366694049,regular
+shahabganj - chandauli,10,0.295182013314887,regular
+shahabganj - chandauli,12,0.42704141796787465,regular
+sikandra agra,2,0.0026131664484004835,irregular
+sikandra agra,4,0.0011495167213648738,irregular
+sikandra agra,6,0.0018276548801504644,irregular
+sikandra agra,8,4.4499403156761375e-05,irregular
+sikandra agra,10,-0.00046412717525590175,irregular
+sikandra agra,12,-0.002104490101719758,irregular
+agarwal mohalla jarwal kasba,2,0.05885649949383598,regular
+agarwal mohalla jarwal kasba,4,0.1521518461641549,regular
+agarwal mohalla jarwal kasba,6,0.1583282911546786,regular
+agarwal mohalla jarwal kasba,8,0.17228913568940651,regular
+agarwal mohalla jarwal kasba,10,0.17285468940999948,regular
+agarwal mohalla jarwal kasba,12,0.17730522612640987,regular
+vinod vihar colony saharanpur,2,0.00909307372715773,irregular
+vinod vihar colony saharanpur,4,-0.01477114591893569,irregular
+vinod vihar colony saharanpur,6,-0.008657587182378412,irregular
+vinod vihar colony saharanpur,8,-0.006289246735027065,irregular
+vinod vihar colony saharanpur,10,-0.0006089943611016224,irregular
+vinod vihar colony saharanpur,12,-0.007357478873465162,irregular
+manwan- sitapur,2,0.031505545202890395,regular
+manwan- sitapur,4,0.07330518177442602,regular
+manwan- sitapur,6,0.09685055572404067,regular
+manwan- sitapur,8,0.13427735563913157,regular
+manwan- sitapur,10,0.14164027863918982,regular
+manwan- sitapur,12,0.14800479861378424,regular
+muradpur -sitapur,2,0.08107077187084843,regular
+muradpur -sitapur,4,0.09551104278698697,regular
+muradpur -sitapur,6,0.11759220168959716,regular
+muradpur -sitapur,8,0.09340266704078204,regular
+muradpur -sitapur,10,0.08933100942445815,regular
+muradpur -sitapur,12,0.06578992334158151,regular
+sarwangi mohalla tikaitnagar,2,0.14319045892491988,regular
+sarwangi mohalla tikaitnagar,4,0.16905306166873124,regular
+sarwangi mohalla tikaitnagar,6,0.21653770050957466,regular
+sarwangi mohalla tikaitnagar,8,0.2295196328410064,regular
+sarwangi mohalla tikaitnagar,10,0.25569615378999244,regular
+sarwangi mohalla tikaitnagar,12,0.2538784555030683,regular
+bahadurpur-bahraich,2,0.08157150037480454,irregular
+bahadurpur-bahraich,4,0.12754694839729452,irregular
+bahadurpur-bahraich,6,0.1664041261132655,irregular
+bahadurpur-bahraich,8,0.19099209249410443,irregular
+bahadurpur-bahraich,10,0.21198810821449,irregular
+bahadurpur-bahraich,12,0.21771753895578183,irregular
+jankipuram lucknow,2,0.01032588503965004,irregular
+jankipuram lucknow,4,0.00833431043282118,irregular
+jankipuram lucknow,6,0.010780143481642801,irregular
+jankipuram lucknow,8,0.00983624797494842,irregular
+jankipuram lucknow,10,0.012488930677392762,irregular
+jankipuram lucknow,12,0.012679999176163581,irregular
+nai basti bahraich,2,0.008318664889377825,irregular
+nai basti bahraich,4,0.01240558594767871,irregular
+nai basti bahraich,6,0.017120775020474377,irregular
+nai basti bahraich,8,0.02092800331696365,irregular
+nai basti bahraich,10,0.021862202934143427,irregular
+nai basti bahraich,12,0.024555864557713303,irregular
+sahibabad industrial area-ghaziabad,2,0.010631551797894767,irregular
+sahibabad industrial area-ghaziabad,4,0.024983045292586326,irregular
+sahibabad industrial area-ghaziabad,6,0.021338172302386216,irregular
+sahibabad industrial area-ghaziabad,8,0.02530784684658649,irregular
+sahibabad industrial area-ghaziabad,10,0.026333017540270842,irregular
+sahibabad industrial area-ghaziabad,12,0.022286478685166533,irregular
+veerangana nagar-jhansi,2,0.046964626855649394,irregular
+veerangana nagar-jhansi,4,0.04432944384189519,irregular
+veerangana nagar-jhansi,6,0.057595524483279315,irregular
+veerangana nagar-jhansi,8,0.06212270702025913,irregular
+veerangana nagar-jhansi,10,0.08087955369546374,irregular
+veerangana nagar-jhansi,12,0.0818523227487844,irregular
+om shanti nagar jhansi,2,0.011526273830681277,irregular
+om shanti nagar jhansi,4,0.02017127795281859,irregular
+om shanti nagar jhansi,6,0.021108433477557864,irregular
+om shanti nagar jhansi,8,0.027124311147072255,irregular
+om shanti nagar jhansi,10,0.030138974996908985,irregular
+om shanti nagar jhansi,12,0.03229698941633963,irregular
+husepur-fatehpur,2,0.07005797048119922,irregular
+husepur-fatehpur,4,0.05139559973758989,irregular
+husepur-fatehpur,6,0.07249583217725453,irregular
+husepur-fatehpur,8,0.05853809956279865,irregular
+husepur-fatehpur,10,0.07238422190110294,irregular
+husepur-fatehpur,12,0.05480086907474646,irregular
+kankari- sitapur,2,0.05877434439172158,regular
+kankari- sitapur,4,0.16317929758859262,regular
+kankari- sitapur,6,0.2277038848978653,regular
+kankari- sitapur,8,0.2920946494248451,regular
+kankari- sitapur,10,0.3081721368303967,regular
+kankari- sitapur,12,0.3180924250942355,regular
+moth-jhansi,2,0.05479775411184007,regular
+moth-jhansi,4,0.11074189569849857,regular
+moth-jhansi,6,0.1258403161785301,regular
+moth-jhansi,8,0.13994082144373077,regular
+moth-jhansi,10,0.16163077330160946,regular
+moth-jhansi,12,0.16766171759009774,regular
+gondaura-barabanki,2,0.11782172056948048,regular
+gondaura-barabanki,4,0.18383891687096343,regular
+gondaura-barabanki,6,0.2424032381702118,regular
+gondaura-barabanki,8,0.20289630452556173,regular
+gondaura-barabanki,10,0.22440935381208005,regular
+gondaura-barabanki,12,0.23197571966441732,regular
+bhadupur sidhauli,2,0.04974873178548023,irregular
+bhadupur sidhauli,4,0.04817857831238648,irregular
+bhadupur sidhauli,6,0.07035377922227493,irregular
+bhadupur sidhauli,8,0.07231026731702483,irregular
+bhadupur sidhauli,10,0.08921209458286727,irregular
+bhadupur sidhauli,12,0.09660447843785547,irregular
+jhauwa khurd- sitapur,2,0.017258869949457134,regular
+jhauwa khurd- sitapur,4,0.06300893206467462,regular
+jhauwa khurd- sitapur,6,0.06443232217511263,regular
+jhauwa khurd- sitapur,8,0.08690213985564854,regular
+jhauwa khurd- sitapur,10,0.08842184103975981,regular
+jhauwa khurd- sitapur,12,0.10748228717793251,regular
+dhaneja- chandauli,2,0.10953042904600419,regular
+dhaneja- chandauli,4,0.06514876680118886,regular
+dhaneja- chandauli,6,0.06307000505989879,regular
+dhaneja- chandauli,8,0.019323764401547594,regular
+dhaneja- chandauli,10,0.03213953843472461,regular
+dhaneja- chandauli,12,-0.010673910312152035,regular
+alambagh- lucknow,2,-0.0003917635794543628,irregular
+alambagh- lucknow,4,0.004284028338470525,irregular
+alambagh- lucknow,6,0.002380076234247741,irregular
+alambagh- lucknow,8,0.007196300684615742,irregular
+alambagh- lucknow,10,0.005487962111646594,irregular
+alambagh- lucknow,12,0.010077382877108465,irregular
+tarinpur sitapur,2,0.02977604262398703,irregular
+tarinpur sitapur,4,0.03179888103930284,irregular
+tarinpur sitapur,6,0.03941687308710473,irregular
+tarinpur sitapur,8,0.046518212406938986,irregular
+tarinpur sitapur,10,0.052047984451749296,irregular
+tarinpur sitapur,12,0.06017200487301366,irregular
+biswan-sitapur,2,0.042498154593319404,regular
+biswan-sitapur,4,0.09577727749314058,regular
+biswan-sitapur,6,0.10233304990541892,regular
+biswan-sitapur,8,0.07725419393274002,regular
+biswan-sitapur,10,0.06074779631113636,regular
+biswan-sitapur,12,0.049317190412560996,regular
+indirapuram- ghaizabad,2,0.01727640424825161,irregular
+indirapuram- ghaizabad,4,0.02374119381745965,irregular
+indirapuram- ghaizabad,6,0.036745457305654594,irregular
+indirapuram- ghaizabad,8,0.04552568896698894,irregular
+indirapuram- ghaizabad,10,0.05339979314042509,irregular
+indirapuram- ghaizabad,12,0.061279743325069025,irregular
+patel nagar fatehpur,2,0.030293085311941303,irregular
+patel nagar fatehpur,4,0.042480480011101385,irregular
+patel nagar fatehpur,6,0.046357720990397144,irregular
+patel nagar fatehpur,8,0.050527439541122265,irregular
+patel nagar fatehpur,10,0.059057133511146276,irregular
+patel nagar fatehpur,12,0.06370355605253575,irregular
+fatehpur-barabanki,2,0.14711204402187317,regular
+fatehpur-barabanki,4,0.15877702537426464,regular
+fatehpur-barabanki,6,0.174622102620541,regular
+fatehpur-barabanki,8,0.15568567224163077,regular
+fatehpur-barabanki,10,0.17627090088424335,regular
+fatehpur-barabanki,12,0.15535998023411768,regular
+ichauli- sitapur,2,0.030352121206629334,regular
+ichauli- sitapur,4,0.06288379061391558,regular
+ichauli- sitapur,6,0.04405869974798837,regular
+ichauli- sitapur,8,0.0674728531536205,regular
+ichauli- sitapur,10,0.06753732941945478,regular
+ichauli- sitapur,12,0.06665074672955729,regular
+mg road ghaziabad,2,0.014756443611254277,irregular
+mg road ghaziabad,4,0.023436395042979452,irregular
+mg road ghaziabad,6,0.03214170106790859,irregular
+mg road ghaziabad,8,0.03632364554022216,irregular
+mg road ghaziabad,10,0.037934025395605975,irregular
+mg road ghaziabad,12,0.04095519548243021,irregular
+palhari barabanki,2,0.10597271815869358,irregular
+palhari barabanki,4,0.1308272366234735,irregular
+palhari barabanki,6,0.20629760648102902,irregular
+palhari barabanki,8,0.2163115392853453,irregular
+palhari barabanki,10,0.25838536493262976,irregular
+palhari barabanki,12,0.25292318872692965,irregular
+allipur-fatehpur,2,0.04669169298191855,regular
+allipur-fatehpur,4,0.02573274102470724,regular
+allipur-fatehpur,6,0.07600215065140525,regular
+allipur-fatehpur,8,0.06046699942969869,regular
+allipur-fatehpur,10,0.1071057685445882,regular
+allipur-fatehpur,12,0.07888020130734097,regular
+sanjay nagar- chandauli city,2,0.07442241504822689,regular
+sanjay nagar- chandauli city,4,0.16440026236519778,regular
+sanjay nagar- chandauli city,6,0.20255290082257116,regular
+sanjay nagar- chandauli city,8,0.24988508128649878,regular
+sanjay nagar- chandauli city,10,0.257511651789996,regular
+sanjay nagar- chandauli city,12,0.2826449198541119,regular
+masvanpur-kanpur,2,0.008385920153059834,irregular
+masvanpur-kanpur,4,0.00931657813383413,irregular
+masvanpur-kanpur,6,0.0132437965616089,irregular
+masvanpur-kanpur,8,0.012509554044849325,irregular
+masvanpur-kanpur,10,0.01810333213680848,irregular
+masvanpur-kanpur,12,0.0169956831280208,irregular
+huzurpur road-kaisarganj,2,0.07719337418773442,regular
+huzurpur road-kaisarganj,4,0.15729777267625566,regular
+huzurpur road-kaisarganj,6,0.1899224373165438,regular
+huzurpur road-kaisarganj,8,0.2333619776856024,regular
+huzurpur road-kaisarganj,10,0.2318578365758044,regular
+huzurpur road-kaisarganj,12,0.2668781778319318,regular
+saraswati nagar risiya,2,0.05179780184060767,regular
+saraswati nagar risiya,4,0.03833137642016804,regular
+saraswati nagar risiya,6,0.056774942602860756,regular
+saraswati nagar risiya,8,0.018525292719271058,regular
+saraswati nagar risiya,10,0.03486392598353971,regular
+saraswati nagar risiya,12,-0.01111057778897595,regular
+karsanda-barabanki,2,0.11043259728597776,regular
+karsanda-barabanki,4,0.1420190184384793,regular
+karsanda-barabanki,6,0.1215914503640011,regular
+karsanda-barabanki,8,0.12036250588976438,regular
+karsanda-barabanki,10,0.11067204317094026,regular
+karsanda-barabanki,12,0.10832987334121469,regular

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use gridfail or OutageTrace, please cite it."
+title: "gridfail: cross-site survival model of grid failure onset and duration"
+version: 0.1.0
+authors:
+  - family-names: Ombiro
+    given-names: Handson
+license: Apache-2.0
+repository-code: "https://github.com/incognitogk9/gridfail"
+abstract: "Discrete-time survival model, dataset tooling and public API for predicting when a site's grid will fail next and for how long."

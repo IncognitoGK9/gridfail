@@ -1,0 +1,320 @@
+{
+  "held_out_districts": [
+    "Agra",
+    "Fatehpur",
+    "Ghaziabad",
+    "Varanasi"
+  ],
+  "holdout_share": 0.2,
+  "n_train_sites": 79,
+  "n_held_sites": 18,
+  "best_epoch": 5,
+  "stride": 4,
+  "test_stride": 4,
+  "by_N": {
+    "0": {
+      "all": {
+        "n_sites": 16,
+        "bss_vs_b0_median": -0.34620050701689076,
+        "bss_vs_b0_mean": -0.7082827172290365,
+        "bss_vs_b0_ci": [
+          -1.1770033536459044,
+          -0.3576338410155753
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.0625,
+        "bss_vs_const_median": -0.32440885705529854,
+        "bss_prior_vs_b0_median": -1.0796802218171337,
+        "bss_vs_prior_median": 0.35037904682275695,
+        "crps_gain_median": -0.008838810784372764,
+        "crps_gain_mean": -0.17084356774037995,
+        "crps_gain_ci": [
+          -0.4545791282989964,
+          0.03234441181484838
+        ],
+        "share_crps_gain_ge_0_10": 0.1875,
+        "crps_gain_prior_median": -0.04516581253124152
+      },
+      "irregular": {
+        "n_sites": 12,
+        "bss_vs_b0_median": -0.8171626052419135,
+        "bss_vs_b0_mean": -0.9183922746857496,
+        "bss_vs_b0_ci": [
+          -1.4620911438784823,
+          -0.513061791087082
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.0,
+        "bss_vs_const_median": -0.7918165410114586,
+        "bss_prior_vs_b0_median": -2.036636942475411,
+        "bss_vs_prior_median": 0.4014616625060302,
+        "crps_gain_median": -0.09877170644196043,
+        "crps_gain_mean": -0.2917013429270776,
+        "crps_gain_ci": [
+          -0.641583648797329,
+          -0.05526192315243393
+        ],
+        "share_crps_gain_ge_0_10": 0.08333333333333333,
+        "crps_gain_prior_median": -0.04516581253124152
+      },
+      "regular": {
+        "n_sites": 4,
+        "bss_vs_b0_median": -0.16249150742707918,
+        "bss_vs_b0_mean": -0.07795404485889634,
+        "bss_vs_b0_ci": [
+          -0.23338802665832642,
+          0.16201739950871658
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.25,
+        "bss_vs_const_median": 0.3138155135970647,
+        "bss_prior_vs_b0_median": -0.3668676291622289,
+        "bss_vs_prior_median": 0.14942304854069954,
+        "crps_gain_median": 0.14731046130116482,
+        "crps_gain_mean": 0.19172975781971302,
+        "crps_gain_ci": [
+          0.08919578993270255,
+          0.3122760324699059
+        ],
+        "share_crps_gain_ge_0_10": 0.5,
+        "crps_gain_prior_median": -0.039821563595217824
+      }
+    },
+    "7": {
+      "all": {
+        "n_sites": 16,
+        "bss_vs_b0_median": -0.0002832678542364908,
+        "bss_vs_b0_mean": 0.01581197378697638,
+        "bss_vs_b0_ci": [
+          -0.027345458503486773,
+          0.06707410874501428
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.125,
+        "bss_vs_const_median": 0.05965606442386423,
+        "bss_prior_vs_b0_median": -0.6105707115461269,
+        "bss_vs_prior_median": 0.3670379097899869,
+        "crps_gain_median": -0.011406957929289474,
+        "crps_gain_mean": -0.06527589029478018,
+        "crps_gain_ci": [
+          -0.2938177120510284,
+          0.09676746995351666
+        ],
+        "share_crps_gain_ge_0_10": 0.3125,
+        "crps_gain_prior_median": -0.03282061694302796
+      },
+      "irregular": {
+        "n_sites": 12,
+        "bss_vs_b0_median": 0.008032651858968676,
+        "bss_vs_b0_mean": -0.000376103108892976,
+        "bss_vs_b0_ci": [
+          -0.03897212046960548,
+          0.040420637554134865
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.08333333333333333,
+        "bss_vs_const_median": 0.03137133347744109,
+        "bss_prior_vs_b0_median": -1.0855880086555958,
+        "bss_vs_prior_median": 0.5452777238544447,
+        "crps_gain_median": -0.06306384748158789,
+        "crps_gain_mean": -0.16727792729491972,
+        "crps_gain_ci": [
+          -0.44178379813736124,
+          0.011770736453189417
+        ],
+        "share_crps_gain_ge_0_10": 0.08333333333333333,
+        "crps_gain_prior_median": -0.05339406780087974
+      },
+      "regular": {
+        "n_sites": 4,
+        "bss_vs_b0_median": -0.007491352898692627,
+        "bss_vs_b0_mean": 0.06437620447458445,
+        "bss_vs_b0_ci": [
+          -0.038442557272558076,
+          0.23906252359500405
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.25,
+        "bss_vs_const_median": 0.3818641517404317,
+        "bss_prior_vs_b0_median": -0.3129108472450468,
+        "bss_vs_prior_median": 0.21430432676758898,
+        "crps_gain_median": 0.23590592996427706,
+        "crps_gain_mean": 0.2407302207056384,
+        "crps_gain_ci": [
+          0.1515581309661534,
+          0.33422560318261907
+        ],
+        "share_crps_gain_ge_0_10": 1.0,
+        "crps_gain_prior_median": 0.02322844854838957
+      }
+    },
+    "30": {
+      "all": {
+        "n_sites": 16,
+        "bss_vs_b0_median": 0.042242247811933364,
+        "bss_vs_b0_mean": 0.06000657260725418,
+        "bss_vs_b0_ci": [
+          0.029116370902766864,
+          0.09667174652870382
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.1875,
+        "bss_vs_const_median": 0.08545128342929309,
+        "bss_prior_vs_b0_median": -0.20465132014452259,
+        "bss_vs_prior_median": 0.17838465797561553,
+        "crps_gain_median": 0.017511021508702485,
+        "crps_gain_mean": 0.03200798088937963,
+        "crps_gain_ci": [
+          -0.07669080258581616,
+          0.13412847093106686
+        ],
+        "share_crps_gain_ge_0_10": 0.375,
+        "crps_gain_prior_median": -0.04557492796619711
+      },
+      "irregular": {
+        "n_sites": 12,
+        "bss_vs_b0_median": 0.051779916948726024,
+        "bss_vs_b0_mean": 0.05310133209463099,
+        "bss_vs_b0_ci": [
+          0.028252291438141987,
+          0.0789343006293757
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.16666666666666666,
+        "bss_vs_const_median": 0.0655819910987791,
+        "bss_prior_vs_b0_median": -0.2747287385097479,
+        "bss_vs_prior_median": 0.2341160043695485,
+        "crps_gain_median": -0.054136097054386934,
+        "crps_gain_mean": -0.03522970721502607,
+        "crps_gain_ci": [
+          -0.14097083744913713,
+          0.0750605548990378
+        ],
+        "share_crps_gain_ge_0_10": 0.16666666666666666,
+        "crps_gain_prior_median": -0.06988526249922078
+      },
+      "regular": {
+        "n_sites": 4,
+        "bss_vs_b0_median": 0.029130212594801197,
+        "bss_vs_b0_mean": 0.08072229414512375,
+        "bss_vs_b0_ci": [
+          0.0028893427807331895,
+          0.21014732705983685
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.25,
+        "bss_vs_const_median": 0.36325546776721995,
+        "bss_prior_vs_b0_median": -0.1237126504258893,
+        "bss_vs_prior_median": 0.13260666565254026,
+        "crps_gain_median": 0.21162778120230025,
+        "crps_gain_mean": 0.23372104520259673,
+        "crps_gain_ci": [
+          0.13433750111786047,
+          0.35519785328762943
+        ],
+        "share_crps_gain_ge_0_10": 1.0,
+        "crps_gain_prior_median": 0.056615774042599765
+      }
+    },
+    "all": {
+      "all": {
+        "n_sites": 16,
+        "bss_vs_b0_median": 0.056839027579958235,
+        "bss_vs_b0_mean": 0.0654920881968924,
+        "bss_vs_b0_ci": [
+          0.0271855740832013,
+          0.11032845051206895
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.1875,
+        "bss_vs_const_median": 0.08177968646518746,
+        "bss_prior_vs_b0_median": 0.0022628778100910463,
+        "bss_vs_prior_median": 0.05841544951689914,
+        "crps_gain_median": -0.017592160336097895,
+        "crps_gain_mean": -0.05259303557572998,
+        "crps_gain_ci": [
+          -0.15452613251938838,
+          0.03348097975283805
+        ],
+        "share_crps_gain_ge_0_10": 0.125,
+        "crps_gain_prior_median": -7.821129299756535e-10
+      },
+      "irregular": {
+        "n_sites": 12,
+        "bss_vs_b0_median": 0.05069567390944241,
+        "bss_vs_b0_mean": 0.04832781425202922,
+        "bss_vs_b0_ci": [
+          0.030042470054743885,
+          0.0659369196247436
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.08333333333333333,
+        "bss_vs_const_median": 0.05967939509455722,
+        "bss_prior_vs_b0_median": 0.001275456897477767,
+        "bss_vs_prior_median": 0.054763162335684235,
+        "crps_gain_median": -0.05656812657494703,
+        "crps_gain_mean": -0.11182946160353646,
+        "crps_gain_ci": [
+          -0.2201635745427905,
+          -0.026029884354515684
+        ],
+        "share_crps_gain_ge_0_10": 0.0,
+        "crps_gain_prior_median": -3.595145847690162e-10
+      },
+      "regular": {
+        "n_sites": 4,
+        "bss_vs_b0_median": 0.12793411447308756,
+        "bss_vs_b0_mean": 0.1169849100314819,
+        "bss_vs_b0_ci": [
+          -0.02592335594609116,
+          0.2489439715674493
+        ],
+        "share_bss_vs_b0_ge_0_10": 0.5,
+        "bss_vs_const_median": 0.4426911398702513,
+        "bss_prior_vs_b0_median": 0.011689136243068388,
+        "bss_vs_prior_median": 0.16268035695143862,
+        "crps_gain_median": 0.1283984668430007,
+        "crps_gain_mean": 0.12511624250768946,
+        "crps_gain_ci": [
+          0.05587961470817415,
+          0.19435287030720477
+        ],
+        "share_crps_gain_ge_0_10": 0.5,
+        "crps_gain_prior_median": -2.413566457803995e-09
+      }
+    }
+  },
+  "retention_vs_all": {
+    "0": {
+      "all": {
+        "onset": -10.81478292614045,
+        "duration": null
+      },
+      "irregular": {
+        "onset": -19.00338943318107,
+        "duration": null
+      },
+      "regular": {
+        "onset": -0.6663598308356016,
+        "duration": 1.5324130103086302
+      }
+    },
+    "7": {
+      "all": {
+        "onset": 0.24143334290151186,
+        "duration": null
+      },
+      "irregular": {
+        "onset": -0.007782332280363454,
+        "duration": null
+      },
+      "regular": {
+        "onset": 0.5502949436577771,
+        "duration": 1.9240525121336143
+      }
+    },
+    "30": {
+      "all": {
+        "onset": 0.9162415531301,
+        "duration": null
+      },
+      "irregular": {
+        "onset": 1.09877371688502,
+        "duration": null
+      },
+      "regular": {
+        "onset": 0.6900231330981108,
+        "duration": 1.8680312045674852
+      }
+    }
+  }
+}

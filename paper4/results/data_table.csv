@@ -1,0 +1,4 @@
+fleet,points,days,start,share_observed,sites_90d,scored_e14,e14_irregular,e14_regular,scored_e30,e30_irregular,e30_regular
+Uttar Pradesh (ESMI),179,1863,2014-11-24,0.22501117218460948,158,124,62,62,115.0,56.0,59.0
+Sierra Leone (nLine),117,366,2023-08-01,0.6116735167281615,112,34,17,17,32.0,16.0,16.0
+Accra (nLine),1655,2192,2018-08-01,0.388400234120596,1605,292,149,143,,,
