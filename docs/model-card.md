@@ -8,7 +8,7 @@
 
 **What it has not seen.** Other countries and grids; feeders of clinics, schools or towers (the training sensors are household and small-business sockets); scheduled load-shedding regimes; records after 2024.
 
-**Known behaviour (paper, Tables II-IV).** It beats time-of-day climatology where supply follows a daily rhythm (regular Uttar Pradesh sites: median Brier skill score 0.16 at 6 h) and adds little elsewhere (about 0.05 at irregular sites, 0.01 in Accra). With no site records it can be worse than the site's own climatology; about 30 days of records recover nine tenths of full-history skill on held-out districts of Uttar Pradesh. Use `/v1/sites/{id}/evaluate` after 14 days to see whether it helps at your site.
+**Known behaviour.** It beats time-of-day climatology where supply follows a daily rhythm (regular Uttar Pradesh sites: median Brier skill score 0.16 at 6 h) and adds little elsewhere (about 0.05 at irregular sites, 0.01 in Accra). With no site records it can be worse than the site's own climatology; about 30 days of records recover nine tenths of full-history skill on held-out districts of Uttar Pradesh. Use `/v1/sites/{id}/evaluate` after 14 days to see whether it helps at your site.
 
 **Approximations in the API.** `p_up` follows one failure-and-restoration cycle and ignores a second failure; the restoration part uses the site's own restoration table.
 

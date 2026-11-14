@@ -22,6 +22,7 @@ dependencies = [
 model = ["torch>=2.2"]
 api = ["fastapi>=0.110", "uvicorn>=0.27", "httpx>=0.27"]
 dev = ["pytest>=8", "httpx>=0.27"]
+experiments = ["lightgbm>=4.0", "matplotlib>=3.8", "polars>=0.20"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
