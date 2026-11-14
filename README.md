@@ -1,19 +1,18 @@
 # gridfail
 
-Code, synthetic fleet generator, saved per-site results and figure scripts for
+Code, synthetic fleet generator, saved per-site results and figure scripts for the paper:
 
 **Quantile Models of Outage Share at Grid-Monitored Sites: Predictability Ceiling and Matched-Control Cold-Start Evaluation**
-Zablon Ombiro, School of Computing and Engineering Sciences, Strathmore University, Nairobi, Kenya (`zablon.ombiro@strathmore.edu`)
 
-## What the paper does
+## What the code does
 
-For a site that logs whether the grid is up, the paper predicts the **share of the next 12 or 24 hours the grid will be down**, as quantiles scored by pinball loss against each site's time-of-week average (skill = 1 − loss / climatology loss). It asks three questions on three fleets (Uttar Pradesh, Sierra Leone, Accra):
+For a site that logs whether the grid is up, the code predicts the **share of the next 12 or 24 hours the grid will be down**, as quantiles scored by pinball loss against each site's time-of-week average (skill = 1 − loss / climatology loss). It asks three questions on three fleets (Uttar Pradesh, Sierra Leone, Accra):
 
 1. **Ceiling.** How much do recent outages add over the calendar alone, at sites whose outages follow no clock?
 2. **Neighbours.** Do other sites in the fleet help a site that already has history?
 3. **New sites.** How should a model for a site with days of history be tested? The usual comparison with a naive own-history table overstates the gain on synthetic fleets where neighbours carry no information; a matched shuffled-neighbour control is needed.
 
-Every number in the paper is written by script from the saved result files, and the paper reports the decision rules it missed.
+Every number in the paper is written by script from the saved result files.
 
 ## Layout
 
@@ -117,10 +116,6 @@ python experiments/e30_coldstart.py data/synth/null_s3_bins.pkl data/synth/null_
 ```
 
 After B2 and B3, run part A again to rebuild tables, numbers and figures.
-
-## Results at a glance
-
-The paper's tables list every number with its interval. Per-site values are in `docs/results/*_sites.csv`; the 9 claims and their verdicts (kept, softened, not claimed, dropped) are in the claims table of the paper.
 
 ## Prediction API prototype
 
