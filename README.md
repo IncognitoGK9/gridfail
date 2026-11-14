@@ -1,9 +1,8 @@
 # gridfail
 
-Predict, for one site, when the next power cut starts and how long it lasts, from that site's own records.
-Discrete-time survival model, open dataset (OutageTrace) and a public API. Paper: *Cross-Site Survival Model of Grid Failure Onset and Duration* (MIPRO 2027).
+Code, synthetic fleet generator, tests and result tables for the paper *Quantile Models of Outage Share at Grid-Monitored Sites: Predictability Ceiling and Matched-Control Cold-Start Evaluation* (Zablon Ombiro; arXiv version in preparation, not yet published).
 
-Status (9 Nov 2026): event tables, baselines, weather features, survival model and API skeleton work and are tested. The API returns a climatology prediction (`climatology-v0`) until `gridfail-survival-v0` is trained.
+The code predicts, for one site, the share of the next 12 or 24 hours the grid will be down, from that site's own power record and, for new sites, from neighbouring sites. It also contains a survival-model prototype for outage onset and duration and an API skeleton. The API returns a climatology prediction (`climatology-v0`) until a trained model is loaded.
 
 ## Install
 ```bash

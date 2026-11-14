@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gridfail"
 version = "0.1.0"
-description = "Cross-site survival model of grid failure onset and duration, with a public prediction API"
+description = "Quantile models of outage share at grid-monitored sites, synthetic fleet generator and evaluation code"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Handson Ombiro" }]
+authors = [{ name = "Zablon Ombiro" }]
 dependencies = [
   "numpy>=1.26",
   "pandas>=2.1",
