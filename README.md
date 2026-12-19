@@ -126,6 +126,10 @@ pip install -e ".[api]"
 uvicorn gridfail.api.app:create_app --factory --port 8000     # docs at http://localhost:8000/docs
 ```
 
+## AI-use statement
+
+In accordance with IEEE policy, the author discloses that large language models were used to assist with drafting, revising and copy-editing the text and with developing and reviewing the analysis code, under the author's direction. The author reviewed and verified all AI-assisted content against the experimental data and takes full responsibility for the content of this paper.
+
 ## Licence and citation
 
 Code: Apache-2.0 (`LICENSE`). Data keep their own licences (ESMI CC0; nLine GridWatch CC BY-NC 4.0). Cite with `CITATION.cff`.
